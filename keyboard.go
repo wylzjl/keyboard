@@ -1,3 +1,4 @@
+// Package keyboard reads user input from the keyboard
 package keyboard
 
 import (
@@ -8,6 +9,8 @@ import (
 	"strings"
 )
 
+// GetFloat read a floating-point number from the keyboard
+// It returns the number read and any error encountered.
 func GetFloat() (float64, error) {
 	reader := bufio.NewReader(os.Stdin)
 	// 使用 空白标识符(_) 忽略错误处理
